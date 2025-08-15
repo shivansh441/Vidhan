@@ -1,0 +1,9 @@
+pymongo
+flask
+flask-restful
+flask-jwt-extended
+passlib
+flask-cors
+requests
+numpy
+scikit-learn
